@@ -139,7 +139,7 @@ spec:
         - name: caCertPath
           value: $(params.caCertPath)
     - name: sign-image
-      image: quay.io/konflux-ci/release-service-utils@sha256:3cb03b14ac9d90ff27070036ce2b50712e65aa285daeb28852254a745bb25dfc
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:347854d48d499b2f90174b791850c88bb1e50379874ec27690afd11ea186a2bb
       computeResources:
         limits:
           memory: 2.5Gi
